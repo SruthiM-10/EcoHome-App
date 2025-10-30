@@ -1,0 +1,50 @@
+{
+  "expo": {
+    "name": "EcoHome",
+    "slug": "EcoHome",
+    "owner": "sruthi12",
+    "version": "1.0.1",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon1.png",
+    "scheme": "ecohome",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/icon1.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.smart.ecohome"
+    },
+    "splash": {
+      "image": "./assets/images/icon1.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/icon1.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "f192cb32-6948-49da-aac2-f4f7bde7a896"
+      }
+    }
+  }
+}
